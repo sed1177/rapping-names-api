@@ -11,6 +11,6 @@ A web application that sends the user information about a Rappers! The informati
 ![Marvel Express project](rappernamesapi.png)
 
 
-## Link to Project:
+<!-- ## Link to Project:
 
-[Live Link](https://savage-auth-production-25bb.up.railway.app/)
+[Live Link](https://savage-auth-production-25bb.up.railway.app/) -->
